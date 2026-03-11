@@ -44,7 +44,7 @@ input.onGesture(Gesture.Shake, function () {
 input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
     gameScore = gameScore + 1
-    basic.showIcon(IconNames.Happy)
+    basic.showIcon(IconNames.Yes)
 })
 
 // displaying your score
