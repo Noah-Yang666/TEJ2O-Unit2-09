@@ -45,6 +45,7 @@ input.onButtonPressed(Button.A, function () {
     basic.clearScreen()
     gameScore = gameScore + 1
     basic.showIcon(IconNames.Yes)
+    basic.showIcon(IconNames.Happy)
 })
 
 // displaying your score
